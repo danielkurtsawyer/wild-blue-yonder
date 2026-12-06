@@ -82,7 +82,7 @@ function SocialMediaLinks() {
         <img src={instagramLogo} alt="Instagram" />
       </a>
       <a
-        href="https://www.youtube.com/@wildblueyonder3557"
+        href="https://youtube.com/@wildblueyonderjams?si=dJnYO1KcKgUyNMvZ"
         target="_blank"
         rel="noopener noreferrer"
         index="4"
